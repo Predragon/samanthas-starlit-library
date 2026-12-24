@@ -613,15 +613,35 @@ html, body, #root {
 
 /* ── Phones: bigger verses, one rhyme per block ─ */
 @media (max-width: 599px) and (orientation: portrait) {
-  /* Center the text between the buttons and the picture */
+  /* Keep the top right corner free for a small video call window (about 108 x 192
+     plus margins), so Dady can read along on a call. Buttons go to its left. */
+  :root {
+    --call-width: 8.25rem;
+    --call-height: 13.25rem;
+  }
+  .text-size {
+    left: calc(1rem + 44px + 0.4rem);
+    right: auto;
+    width: calc(88px + 0.4rem);
+    flex-wrap: wrap;
+  }
+  .library-header {
+    min-height: calc(var(--call-height) - 2rem);
+    padding-right: var(--call-width);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  /* Center the text between the call window and the picture */
   .reader-page {
     justify-content: flex-start;
-    padding: calc(4.5rem + env(safe-area-inset-top, 0px)) 1rem 3rem;
+    padding: calc(var(--call-height) + env(safe-area-inset-top, 0px)) 1rem 3rem;
   }
   .page-verse { padding-bottom: calc(50vw + 0.5rem); }
   .verse-text, .cover-content, .refrain-content, .goodnight-content { margin-block: auto; }
 
-  .verse-text { width: 100%; max-width: 30rem; padding: 1.1rem 0.9rem; }
+  .verse-text { width: 100%; max-width: 30rem; padding: 0.8rem 0.9rem; }
 
   /* Wrapped halves sit close together, with a gap before the next line of the poem */
   .verse-line {
@@ -629,7 +649,7 @@ html, body, #root {
     line-height: 1.22;
     text-wrap: balance;
   }
-  .verse-line + .verse-line { margin-top: 0.55em; }
+  .verse-line + .verse-line { margin-top: 0.45em; }
 
   .refrain-text .verse-line { font-size: calc(1.6rem * var(--text-scale, 1)); font-weight: 600; opacity: 1; }
   .goodnight-text .verse-line { font-size: calc(1.7rem * var(--text-scale, 1)); }
