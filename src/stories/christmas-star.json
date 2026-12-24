@@ -1,0 +1,251 @@
+{
+  "id": "christmas-star",
+  "title": "Samantha and the Christmas Star",
+  "emoji": "🎄",
+  "author": "Dady Fredy",
+  "subtitle": "A Christmas Present from Dady Fredy",
+  "date": "2026-12-24",
+  "dedication": "For Samantha — Merry Christmas, mala zvezdice. With all my love, Dady.",
+  "closingEmoji": "⭐🎄💤",
+  "theme": {
+    "sky": [
+      "#13244f",
+      "#1c0a1e"
+    ],
+    "accent": "#ffd36b",
+    "mood": "christmas-wonder"
+  },
+  "refrain": {
+    "scene": "cs-refrain",
+    "closingScene": "cs-refrain-lit",
+    "lines": [
+      "Five little points on a star in the night —",
+      "Who's at the door now, to help it shine bright?"
+    ],
+    "closing": [
+      "Five little points on a star in the night —",
+      "And you, little zvezdice… you are the light."
+    ],
+    "afterStanzas": [
+      4,
+      7
+    ]
+  },
+  "pages": [
+    {
+      "type": "cover",
+      "title": "Samantha and the Christmas Star",
+      "subtitle": "A Christmas Present from Dady Fredy",
+      "emoji": "🎄",
+      "dedication": "For Samantha — Merry Christmas, mala zvezdice. With all my love, Dady."
+    },
+    {
+      "type": "verse",
+      "scene": "cs-lane",
+      "stanza": 1,
+      "lines": [
+        "It was Christmas Eve night, and all down the lane",
+        "Bright paper parols lit up each windowpane.",
+        "There were red ones and green ones and gold ones that spun —",
+        "But the window at Sip & Sing didn't have one."
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-bamboo",
+      "stanza": 2,
+      "lines": [
+        "\"Dady,\" Samantha said, \"where is our star?",
+        "How will Christmas be able to find where we are?\"",
+        "He smiled, and he brought out five sticks of bamboo,",
+        "Some paper, some string, and a big pot of glue."
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-dark",
+      "stanza": 3,
+      "lines": [
+        "They tied it and taped it, they glued every seam,",
+        "But the star stayed as dark as a night with no dream.",
+        "They tried every bulb, and they tried every switch,",
+        "They gave it a tap and a twist and a twitch!"
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-knock",
+      "stanza": 4,
+      "lines": [
+        "\"A real Christmas star,\" Dady said, \"only glows",
+        "With a gift from a friend on each one of its toes.",
+        "Five points and five friends…\" And before he was done",
+        "Came a knock at the door — knock, knock, KNOCK! — number one!"
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-bayani",
+      "stanza": 5,
+      "lines": [
+        "Bayani the dolphin swooped in from the bay,",
+        "With sea-spray still dripping the whole of the way.",
+        "\"I've brought you a pearl from the floor of the sea!\"",
+        "And he hung it up, smiling: \"The first point's from me!\""
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-duga",
+      "stanza": 6,
+      "lines": [
+        "Then hooves on the rooftop went clippety-clop,",
+        "And Duga the unicorn slid to a stop!",
+        "She snipped off a ribbon of rainbow, brand new:",
+        "\"Mala zvezdice, this is for you. That makes two!\""
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-svetlost",
+      "stanza": 7,
+      "lines": [
+        "A soft velvet hum floated down from the sky,",
+        "And the lanterns all swayed as a ship drifted by.",
+        "It was Svetlost the starship, as bright as can be!",
+        "She sprinkled on stardust and hummed, \"That makes three.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-ivana",
+      "stanza": 8,
+      "lines": [
+        "The next knock was tiny, so quiet and small",
+        "That they almost did not even hear it at all.",
+        "Little Ivana peeked in at the door",
+        "With a lucky green clover: \"And I'm number four!\""
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-socks",
+      "stanza": 9,
+      "lines": [
+        "Then a THUMP and a BUMP and the loudest of knocks —",
+        "In wiggled the Monster all made out of socks!",
+        "\"Tonight the whole WORLD hangs up socks! Sakes alive!",
+        "It's my favorite night! Here's my best: number five!\""
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-count",
+      "stanza": 10,
+      "lines": [
+        "Five gifts on five points! So they counted to ten…",
+        "But the star was still dark. So they counted again.",
+        "Samantha's lip trembled. \"Oh, what did we miss?\"",
+        "And Dady knelt down, and he gave her a kiss."
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-zvezdice",
+      "stanza": 11,
+      "lines": [
+        "\"There's a name that I call you at bedtime,\" he said,",
+        "\"When I straighten the pillow beneath your sweet head.",
+        "It's zvezdice, anak. That means 'little star.'",
+        "The light in the middle? That's just who you are.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-light",
+      "stanza": 12,
+      "lines": [
+        "So Samantha reached up, and she hugged the star tight,",
+        "And her heart went tap, tap… and it filled up with light!",
+        "Gold poured through the window and under the door,",
+        "And up past the rooftops, and up even more!"
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-party",
+      "stanza": 13,
+      "lines": [
+        "\"Oh!\" Mammy laughed, running in. \"How it glows!\"",
+        "And she turned up the music as loud as it goes.",
+        "The unicorn sang, and the dolphin sang, too,",
+        "And the Sock Monster only knew \"Sock-a-doo-doo!\""
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-two-countries",
+      "stanza": 14,
+      "lines": [
+        "That light crossed the ocean, the clouds, and the snow,",
+        "Till it lit up old Belgrade, all sleepy below.",
+        "Two countries looked up at one bright little star,",
+        "And Christmas said, \"THERE! Now I see where you are!\""
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-farewell",
+      "stanza": 15,
+      "lines": [
+        "But even the merriest parties must rest,",
+        "And even good friends must go home to their nest.",
+        "They hugged her goodnight, every flipper and hoof,",
+        "Every paw, every sock, and flew off past the roof."
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-present",
+      "stanza": 16,
+      "lines": [
+        "\"But Dady,\" she yawned, \"don't I get a gift, too?\"",
+        "\"You just hugged them,\" he whispered. \"I made them for you.",
+        "Each dolphin, each starship, each story, each rhyme —",
+        "I was wrapping your present, one night at a time.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-promise",
+      "stanza": 17,
+      "lines": [
+        "And Dady Fredy held Samantha so tight,",
+        "And whispered the words he says every night:",
+        "\"Wherever I wander, anak, wherever I roam —",
+        "You're the star that I follow to find my way home.\""
+      ]
+    },
+    {
+      "type": "verse",
+      "scene": "cs-final",
+      "stanza": 18,
+      "lines": [
+        "So close your bright eyes now, my Samantha, my dear,",
+        "The star's in the window, and Christmas is here.",
+        "Of all of the presents there ever could be,",
+        "The best one was you. You were given to me."
+      ]
+    },
+    {
+      "type": "goodnight",
+      "scene": "cs-final",
+      "lines": [
+        "Merry Christmas, Samantha.",
+        "Goodnight, anak.",
+        "Love, Dady"
+      ],
+      "emoji": "⭐🎄💤"
+    }
+  ]
+}

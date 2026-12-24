@@ -9,8 +9,9 @@ import bicycleNights from './bicycle-nights.json';
 import samanthasSuperpower from './samanthas-superpower.json';
 import sockMonster from './sock-monster.json';
 import forestIvana from './forest-ivana.json';
+import christmasStar from './christmas-star.json';
 
-const stories = [midnightRide, skyDolphins, flightToSerbia, starlitDream, rainbowUnicorn, shipOfStars, whenSamanthaBegan, bicycleNights, samanthasSuperpower, sockMonster, forestIvana];
+const stories = [midnightRide, skyDolphins, flightToSerbia, starlitDream, rainbowUnicorn, shipOfStars, whenSamanthaBegan, bicycleNights, samanthasSuperpower, sockMonster, forestIvana, christmasStar];
 
 export default stories;
 

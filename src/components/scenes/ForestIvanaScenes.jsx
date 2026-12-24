@@ -34,7 +34,7 @@ function Forest({ opacity = 0.22 }) {
   );
 }
 
-function Bunny({ x, y, scale = 1, opacity = 0.4, color = '#f4f4ee', leaf = false, flip = false }) {
+export function Bunny({ x, y, scale = 1, opacity = 0.4, color = '#f4f4ee', leaf = false, flip = false }) {
   return (
     <g transform={`translate(${x}, ${y}) scale(${flip ? -scale : scale}, ${scale})`} opacity={opacity}>
       {/* Upright ears */}
@@ -55,7 +55,7 @@ function Bunny({ x, y, scale = 1, opacity = 0.4, color = '#f4f4ee', leaf = false
   );
 }
 
-function Walker({ x, y = 185, tall = false, opacity = 0.3, color = '#e8c8a8' }) {
+export function Walker({ x, y = 185, tall = false, opacity = 0.3, color = '#e8c8a8', shirt = tall ? '#3a6a8a' : '#ff9fc8' }) {
   // Simple silhouette: Dady (tall) or Samantha (small)
   const h = tall ? 70 : 40;
   const headR = tall ? 9 : 7;
@@ -63,14 +63,14 @@ function Walker({ x, y = 185, tall = false, opacity = 0.3, color = '#e8c8a8' }) 
     <g opacity={opacity}>
       <circle cx={x} cy={y - h - headR} r={headR} fill={color} />
       <rect x={x - (tall ? 10 : 7)} y={y - h} width={tall ? 20 : 14} height={h * 0.6} rx="5"
-        fill={tall ? '#3a6a8a' : '#ff9fc8'} />
+        fill={shirt} />
       <rect x={x - (tall ? 8 : 5)} y={y - h * 0.4} width={tall ? 6 : 4} height={h * 0.4} fill="#2a2a3a" />
       <rect x={x + (tall ? 2 : 1)} y={y - h * 0.4} width={tall ? 6 : 4} height={h * 0.4} fill="#2a2a3a" />
     </g>
   );
 }
 
-function Clover({ x, y, scale = 1, opacity = 0.4, four = false }) {
+export function Clover({ x, y, scale = 1, opacity = 0.4, four = false }) {
   const leaves = four ? [0, 90, 180, 270] : [0, 120, 240];
   return (
     <g transform={`translate(${x}, ${y}) scale(${scale})`} opacity={opacity}>

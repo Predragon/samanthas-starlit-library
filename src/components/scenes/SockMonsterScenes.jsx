@@ -24,7 +24,7 @@ function Bunny({ x, y, scale = 1, opacity = 0.35, color = '#ffd6ea' }) {
   );
 }
 
-function Sock({ x, y, scale = 1, color = PINK, rotate = 0, hearts = false, stripes = false, opacity = 0.35 }) {
+export function Sock({ x, y, scale = 1, color = PINK, rotate = 0, hearts = false, stripes = false, opacity = 0.35 }) {
   return (
     <g transform={`translate(${x}, ${y}) rotate(${rotate}) scale(${scale})`} opacity={opacity}>
       <path d="M0,0 L10,0 L10,22 Q10,30 18,30 L22,30 Q28,30 28,36 Q28,42 20,42 L6,42 Q0,42 0,34Z" fill={color} />
@@ -42,7 +42,7 @@ function Sock({ x, y, scale = 1, color = PINK, rotate = 0, hearts = false, strip
   );
 }
 
-function SockMonster({ x, y, scale = 1, opacity = 0.3, crying = false, happy = false }) {
+export function SockMonster({ x, y, scale = 1, opacity = 0.3, crying = false, happy = false }) {
   const colors = ['#8a8aa0', '#6a90c0', '#c0a060', '#80b090', '#a070c0', '#c07070'];
   return (
     <g transform={`translate(${x}, ${y}) scale(${scale})`} opacity={opacity}>

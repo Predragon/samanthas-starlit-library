@@ -58,6 +58,14 @@ import {
 } from './ForestIvanaScenes';
 
 import {
+  CsLaneScene, CsBambooScene, CsDarkScene, CsKnockScene,
+  CsBayaniScene, CsDugaScene, CsSvetlostScene, CsIvanaScene,
+  CsSocksScene, CsCountScene, CsZvezdiceScene, CsLightScene,
+  CsPartyScene, CsTwoCountriesScene, CsFarewellScene, CsPresentScene,
+  CsPromiseScene, CsFinalScene, CsRefrainScene, CsRefrainLitScene,
+} from './ChristmasStarScenes';
+
+import {
   CloudsScene, FlightScene, OceanScene, DefaultScene,
 } from './GenericScenes';
 
@@ -196,6 +204,28 @@ const SCENES = {
   'fw-proud': FwProudScene,
   'fw-shoulders': FwShouldersScene,
   'fw-sleepy': FwSleepyScene,
+
+  // Samantha and the Christmas Star
+  'cs-lane': CsLaneScene,
+  'cs-bamboo': CsBambooScene,
+  'cs-dark': CsDarkScene,
+  'cs-knock': CsKnockScene,
+  'cs-bayani': CsBayaniScene,
+  'cs-duga': CsDugaScene,
+  'cs-svetlost': CsSvetlostScene,
+  'cs-ivana': CsIvanaScene,
+  'cs-socks': CsSocksScene,
+  'cs-count': CsCountScene,
+  'cs-zvezdice': CsZvezdiceScene,
+  'cs-light': CsLightScene,
+  'cs-party': CsPartyScene,
+  'cs-two-countries': CsTwoCountriesScene,
+  'cs-farewell': CsFarewellScene,
+  'cs-present': CsPresentScene,
+  'cs-promise': CsPromiseScene,
+  'cs-final': CsFinalScene,
+  'cs-refrain': CsRefrainScene,
+  'cs-refrain-lit': CsRefrainLitScene,
 
   // Generic fallbacks
   clouds: CloudsScene,

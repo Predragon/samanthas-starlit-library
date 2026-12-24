@@ -14,7 +14,7 @@ function buildPages(story) {
     pages.push(page);
 
     if (refrain && page.type === 'verse' && refrain.afterStanzas.includes(stanzaCount)) {
-      pages.push({ type: 'refrain', lines: refrain.lines, scene: 'refrain' });
+      pages.push({ type: 'refrain', lines: refrain.lines, scene: refrain.scene || 'refrain' });
     }
   }
 
@@ -25,7 +25,7 @@ function buildPages(story) {
       pages.splice(goodnightIdx, 0, {
         type: 'refrain',
         lines: refrain.closing,
-        scene: 'refrain',
+        scene: refrain.closingScene || refrain.scene || 'refrain',
         isClosing: true
       });
     }
