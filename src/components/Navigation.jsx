@@ -18,7 +18,7 @@ export default function Navigation({ total, current, accent, onGo }) {
           />
         ))
       ) : (
-        <span style={{ fontSize: '0.75rem', color: 'rgba(255,255,255,0.4)' }}>
+        <span style={{ fontSize: '0.9rem', color: 'rgba(255,255,255,0.65)' }}>
           {current + 1} / {total}
         </span>
       )}
